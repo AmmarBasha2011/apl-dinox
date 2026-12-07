@@ -1,0 +1,20 @@
+{
+  "name": "dinox",
+  "package": "dinox",
+  "version": "1.0.0",
+  "title": "مكتبة dinox — مكتبة dinox للغة APL للغة APL",
+  "description": "مكتبة dinox للغة APL. كلمات عربية للغة APL تلف حزمة dinox.",
+  "entry": "dinox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dinox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dinox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dinox"
+}
