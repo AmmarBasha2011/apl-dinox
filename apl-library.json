@@ -3,7 +3,7 @@
  "package": "dinox",
  "version": "1.0.0",
  "title": "مكتبة dinox للغة APL",
- "description": "مكتبة dinox للغة APL. كلمات عربية للغة APL تلف حزمة dinox.",
+ "description": "مشغّلات عصبية موجّهة بالمشتقات بأسماء عربية: توليد المشفّرات من اليعقوبيات الكاملة.",
  "entry": "dinox_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
